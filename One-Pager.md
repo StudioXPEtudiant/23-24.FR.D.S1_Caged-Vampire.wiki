@@ -15,7 +15,7 @@ Un **vampire tueur à gage** qui peut se **déplacer** de gauche à droite et **
 La caméra est vue de côté elle n’est pas contrôlable par le joueur mais elle le suit continuellement
 
 ## Contrôles : 
-wasd/zqsd et sourie. sourie pour viser et tirer, w/z pour sauter, ad/qd pour aller de gauche à droite, s pour s'accroupir. 
+![](https://github.com/StudioXPEtudiant/23-24.FR.D.S1_Caged-Vampire/blob/Theo/!DOCUMENTATIONS/Images/Controller_Schema.svg)
 
 # Boucles de gameplay : 
 ## Long terme : 
