@@ -10,8 +10,8 @@
 # [Hollow Knight](https://store.steampowered.com/app/367520/Hollow_Knight/)
 ![](https://github.com/StudioXPEtudiant/23-24.FR.D.S1_Caged-Vampire/blob/Theo/!DOCUMENTATIONS/Images/References/Hollow_Knight.jpg)
 
-# [Metal Slug](https://store.steampowered.com/app/366250/METAL_SLUG/)
-![](https://github.com/StudioXPEtudiant/23-24.FR.D.S1_Caged-Vampire/blob/Theo/!DOCUMENTATIONS/Images/References/METAL_SLUG.jpg)
+# [CupHead](https://store.steampowered.com/app/268910/Cuphead/)
+![](https://github.com/StudioXPEtudiant/23-24.FR.D.S1_Caged-Vampire/blob/Theo/!DOCUMENTATIONS/Images/References/CupHead.jpg)
 
 # [Mark of the Ninja](https://store.steampowered.com/app/860950/Mark_of_the_Ninja_Remastered/)
 ![](https://github.com/StudioXPEtudiant/23-24.FR.D.S1_Caged-Vampire/blob/Theo/!DOCUMENTATIONS/Images/References/Mark_of_the_Ninja.jpg)
