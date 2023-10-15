@@ -16,6 +16,7 @@ La caméra est vue de côté elle n’est pas contrôlable par le joueur mais el
 
 ## Contrôles : 
 ![](https://github.com/StudioXPEtudiant/23-24.FR.D.S1_Caged-Vampire/blob/Theo/!DOCUMENTATIONS/Images/Controller_Schema.svg)
+![](https://github.com/StudioXPEtudiant/23-24.FR.D.S1_Caged-Vampire/blob/Theo/!DOCUMENTATIONS/Images/Controller_Gamepad_Diagram.png)
 
 # Boucles de gameplay : 
 ## Long terme : 
