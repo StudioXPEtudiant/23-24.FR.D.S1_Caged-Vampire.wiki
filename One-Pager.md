@@ -5,7 +5,7 @@
 | Plateforme| PC
 | Nombre de joueurs| 1
 | Réseau | local
-| Contrôles| Clavier/Souris
+| Contrôles| Clavier/Souris et Manette
 
 # 3C :
 ## Character :
