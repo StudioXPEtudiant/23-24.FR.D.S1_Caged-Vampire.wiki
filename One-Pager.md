@@ -8,7 +8,7 @@
 | Contrôles| Clavier/Souris et Manette
 
 # 3C :
-## Character :
+## [[Character]] :
 Un **vampire tueur à gage** qui peut se **déplacer** de gauche à droite et **sauter** ou il peut se déplacer en faisant des **dash** qui lui permettent notamment de faire des **doubles sauts**. Il peut **s’accroupir** pour être plus **furtif** ou carrément **s’allonger** il peut **utiliser** diverses armes à distance (par exemple des couteaux de lancer) et il a diverses **capacités** que le joueur peut **choisir** en début de partie.
 
 ## Caméra :
