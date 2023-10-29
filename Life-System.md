@@ -1,0 +1,6 @@
+Toutes les entités (Joueur/PNJ) ont un certains nombre de points de vie qui baissent en subissant des dégâts par exemple en étant touché par un projectile la vie du joueur est représenté sous une forme de barre :
+![](https://github.com/StudioXPEtudiant/23-24.FR.D.S1_Caged-Vampire/blob/Life_System/!DOCUMENTATIONS/Images/Health_Bar.svg)
+
+# Partie du corps
+Selon quel partie du corps est touché les dégâts ne seront pas les mêmes
+![](https://github.com/StudioXPEtudiant/23-24.FR.D.S1_Caged-Vampire/blob/Life_System/!DOCUMENTATIONS/Images/Damage_Schema.svg)
